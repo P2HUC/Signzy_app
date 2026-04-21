@@ -32,12 +32,11 @@ export const PracticeModal = () => {
           </div>
 
           <DialogTitle className="text-center text-2xl font-bold">
-            Practice lesson
+            Bài luyện tập
           </DialogTitle>
 
           <DialogDescription className="text-center text-base">
-            Use practice lessons to regain hearts and points. You cannot loose
-            hearts or points in practice lessons.
+            Làm bài luyện tập để hồi phục trái tim. Bạn sẽ không bị trừ tim hay điểm ở đây.
           </DialogDescription>
         </DialogHeader>
 
@@ -49,7 +48,7 @@ export const PracticeModal = () => {
               size="lg"
               onClick={close}
             >
-              I understand
+              Tôi đã hiểu
             </Button>
           </div>
         </DialogFooter>

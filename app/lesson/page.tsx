@@ -17,8 +17,8 @@ const LessonPage = async () => {
 
   if (!lesson || !userProgress) return redirect("/learn");
 
-  const initialPercentage = lesson.totalUnitChallenges > 0 
-    ? (lesson.completedUnitChallenges / lesson.totalUnitChallenges) * 100
+  const initialPercentage = lesson.challenges.length > 0 
+    ? (lesson.challenges.filter((challenge) => challenge.completed).length / lesson.challenges.length) * 100
     : 0;
 
   return (

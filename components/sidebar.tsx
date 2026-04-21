@@ -27,16 +27,16 @@ export const Sidebar = ({ className }: SidebarProps) => {
       </Link>
 
       <div className="flex flex-1 flex-col gap-y-2">
-        <SidebarItem label="Learn" href="/learn" iconSrc="/learn.svg" />
-        <SidebarItem label="Review" href="/review" iconSrc="/review.svg" />
-        <SidebarItem label="Video Courses" href="/video-courses" iconSrc="/icon/media.png" />
+        <SidebarItem label="Học tập" href="/learn" iconSrc="/learn.svg" />
+        <SidebarItem label="Ôn tập" href="/review" iconSrc="/review.svg" />
+        <SidebarItem label="Khóa học Video" href="/video-courses" iconSrc="/icon/media.png" />
         <SidebarItem
-          label="Leaderboard"
+          label="Xếp hạng"
           href="/leaderboard"
           iconSrc="/leaderboard.svg"
         />
-        <SidebarItem label="Quests" href="/quests" iconSrc="/quests.svg" />
-        <SidebarItem label="Shop" href="/shop" iconSrc="/shop.svg" />
+        <SidebarItem label="Nhiệm vụ" href="/quests" iconSrc="/quests.svg" />
+        <SidebarItem label="Cửa hàng" href="/shop" iconSrc="/shop.svg" />
       </div>
 
       <div className="px-4 py-2">

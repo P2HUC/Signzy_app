@@ -23,12 +23,10 @@ export default function MarketingPage() {
           {/* Left Side: Copy & CTA */}
           <div className="flex w-full flex-col items-center text-center lg:w-1/2 lg:items-start lg:text-left">
             <h1 className="mb-6 max-w-[600px] text-4xl font-extrabold tracking-tight text-white lg:text-6xl lg:leading-[1.1]">
-              The way to master Sign Language.
+              Cách để làm chủ ngôn ngữ ký hiệu.
             </h1>
             <p className="mb-8 max-w-[500px] text-lg text-slate-300 lg:text-xl">
-              Learn through motion, not text. Watch, tap, and connect with our
-              interactive, video-first platform designed for real-world
-              communication.
+              Học thông qua chuyển động, thay vì sách giáo khoa dài dòng. Khám phá, tương tác và kết nối với nền tảng video tương tác được thiết kế một cách dễ hiểu.
             </p>
 
             <div className="flex w-full max-w-[330px] flex-col items-center gap-y-3 lg:items-start">
@@ -43,7 +41,7 @@ export default function MarketingPage() {
                       size="lg"
                       className="h-14 w-full rounded-xl bg-blue-600 text-lg font-bold text-white shadow-lg shadow-blue-900/40 hover:bg-blue-500"
                     >
-                      Start Learning Now !!!
+                      Bắt đầu học ngay
                     </Button>
                   </SignUpButton>
 
@@ -53,7 +51,7 @@ export default function MarketingPage() {
                       variant="ghost"
                       className="w-full text-blue-400 hover:bg-blue-950/50 hover:text-blue-300"
                     >
-                      I already have an account
+                      Tôi đã có tài khoản
                     </Button>
                   </SignInButton>
                 </SignedOut>
@@ -64,7 +62,7 @@ export default function MarketingPage() {
                     className="h-14 w-full rounded-xl bg-blue-600 text-lg font-bold text-white shadow-lg shadow-blue-900/40 hover:bg-blue-500"
                     asChild
                   >
-                    <Link href="/learn">Continue Learning</Link>
+                    <Link href="/learn">Tiếp tục học</Link>
                   </Button>
                 </SignedIn>
               </ClerkLoaded>
@@ -107,11 +105,10 @@ export default function MarketingPage() {
         <div className="mx-auto max-w-6xl">
           <div className="mb-16 text-center">
             <h2 className="mb-4 text-3xl font-bold text-white lg:text-4xl">
-              Why Signzy works
+              Tại sao Signzy lạ<i></i> hiệu quả
             </h2>
             <p className="mx-auto max-w-2xl text-lg text-slate-400">
-              We threw out the textbook and built a platform around how sign
-              language is actually learned: through seeing and doing.
+              Chúng tôi tránh sử dụng lí thuyết rườm rà và xây dựng một nền tảng dựa trên cách học ngôn ngữ ký hiệu thực tế: thông qua việc quan sát và thực hành.
             </p>
           </div>
 
@@ -122,11 +119,10 @@ export default function MarketingPage() {
                 <Video className="h-8 w-8" />
               </div>
               <h3 className="mb-3 text-xl font-bold text-white">
-                Video-First Learning
+                Học tập qua Video
               </h3>
               <p className="text-slate-400">
-                No static images or lengthy text. Learn from high-quality,
-                continuous video clips.
+                Không có hình ảnh tĩnh hay văn bản dài dòng. Học từ các đoạn video liên tục và flash card sinh động.
               </p>
             </div>
 
@@ -136,11 +132,10 @@ export default function MarketingPage() {
                 <Rewind className="h-8 w-8" />
               </div>
               <h3 className="mb-3 text-xl font-bold text-white">
-                Precision Playback
+                Lộ trình học tập rõ ràng
               </h3>
               <p className="text-slate-400">
-                Control the speed. Slow down complex signs to see exactly how
-                hands and expressions move.
+                Chia thành từng bài và các tiết học với mức dộ nâng cao.
               </p>
             </div>
 
@@ -150,11 +145,10 @@ export default function MarketingPage() {
                 <Gamepad2 className="h-8 w-8" />
               </div>
               <h3 className="mb-3 text-xl font-bold text-white">
-                Bite-Sized Lessons
+                Bài học ngắn gọn
               </h3>
               <p className="text-slate-400">
-                Gamified, interactive challenges keep you motivated to learn
-                just a few minutes every day.
+                Các thử thách tương tác, được trò chơi hóa giúp bạn có động lực học vài phút mỗi ngày.
               </p>
             </div>
           </div>

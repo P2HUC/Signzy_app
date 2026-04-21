@@ -52,10 +52,10 @@ const LeaderboardPage = async () => {
           />
 
           <h1 className="my-6 text-center text-2xl font-bold text-neutral-800">
-            Leaderboard
+            Bảng xếp hạng
           </h1>
           <p className="mb-6 text-center text-lg text-muted-foreground">
-            See where you stand among other learners in the community.
+            Xem bạn đang ở vị trí nào so với những học viên khác trong cộng đồng.
           </p>
 
           <Separator className="mb-4 h-0.5 rounded-full" />

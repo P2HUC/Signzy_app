@@ -32,14 +32,14 @@ export const Footer = ({
         {status === "correct" && (
           <div className="flex items-center text-base font-bold text-green-500 lg:text-2xl">
             <CheckCircle className="mr-2 h-5 w-5 lg:h-6 lg:w-6" />
-            Nicely done!
+            Làm tốt lắm!
           </div>
         )}
 
         {status === "wrong" && (
           <div className="flex items-center text-base font-bold text-rose-500 lg:text-2xl">
             <XCircle className="mr-2 h-5 w-5 lg:h-6 lg:w-6" />
-            Try again.
+            Thử lại.
           </div>
         )}
 
@@ -50,7 +50,7 @@ export const Footer = ({
             className="h-8 text-sm lg:h-10 lg:text-base"
             onClick={() => (window.location.href = `/lesson/${lessonId}`)}
           >
-            Practice again
+            Luyện tập lại
           </Button>
         )}
 
@@ -62,10 +62,10 @@ export const Footer = ({
           size={isMobile ? "sm" : "default"}
           variant={status === "wrong" ? "danger" : "secondary"}
         >
-          {status === "none" && "Check"}
-          {status === "correct" && "Next"}
-          {status === "wrong" && "Retry"}
-          {status === "completed" && "Continue"}
+          {status === "none" && "Kiểm tra"}
+          {status === "correct" && "Tiếp theo"}
+          {status === "wrong" && "Thử lại"}
+          {status === "completed" && "Tiếp tục"}
         </Button>
       </div>
     </footer>

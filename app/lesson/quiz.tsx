@@ -107,7 +107,7 @@ export const Quiz = ({
             }
 
             void correctControls.play();
-            setPercentage((prev) => prev + 100 / totalUnitChallenges);
+            setPercentage((prev) => prev + 100 / challenges.length);
 
             // This is a practice
             if (initialPercentage === 100) {
@@ -116,7 +116,7 @@ export const Quiz = ({
 
             onNext();
           })
-          .catch(() => toast.error("Something went wrong. Please try again."));
+          .catch(() => toast.error("Đã xảy ra lỗi. Vui lòng thử lại."));
       });
       return;
     }
@@ -151,14 +151,14 @@ export const Quiz = ({
 
             void correctControls.play();
             setStatus("correct");
-            setPercentage((prev) => prev + 100 / totalUnitChallenges);
+            setPercentage((prev) => prev + 100 / challenges.length);
 
             // This is a practice
             if (initialPercentage === 100) {
               setHearts((prev) => Math.min(prev + 1, MAX_HEARTS));
             }
           })
-          .catch(() => toast.error("Something went wrong. Please try again."));
+          .catch(() => toast.error("Đã xảy ra lỗi. Vui lòng thử lại."));
       });
     } else {
       startTransition(() => {
@@ -174,7 +174,7 @@ export const Quiz = ({
 
             if (!response?.error) setHearts((prev) => Math.max(prev - 1, 0));
           })
-          .catch(() => toast.error("Something went wrong. Please try again."));
+          .catch(() => toast.error("Đã xảy ra lỗi. Vui lòng thử lại."));
       });
     }
   };
@@ -208,7 +208,7 @@ export const Quiz = ({
           />
 
           <h1 className="text-lg font-bold text-neutral-700 lg:text-3xl">
-            Great job! <br /> You&apos;ve completed the lesson.
+            Tuyệt vời! <br /> Bạn đã hoàn thành bài học.
           </h1>
 
           <div className="flex w-full items-center gap-x-4">
@@ -231,7 +231,7 @@ export const Quiz = ({
 
   const title =
     challenge.type === "ASSIST"
-      ? "Select the correct meaning"
+      ? "Chọn ý nghĩa chính xác"
       : challenge.question;
 
   return (
